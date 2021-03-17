@@ -1,0 +1,95 @@
+```js
+{
+entities: {
+        users:{
+            12:{
+                id: 12,
+                username: charmdimsure,
+                email: charming@aaa.com,
+            },
+            
+            32:{
+                id: 32,
+                username: lonewolf321#4432,
+                email: lonewolf@321.com,
+            },
+        },
+
+        servers:{
+            14:{
+                id: 14,
+                servername: blue_barracudas,
+                description: The best LOTHT team!
+                owner_id: 12,
+            },
+
+            21:{
+                id: 21,
+                servername: ToAnyOne,
+                owner_id: 12,
+            },
+
+            30:{
+                id: 30,
+                servername: KixTrade,
+                owner_id: 32,
+            },
+        }
+        channels:{
+            6:{
+                id: 6,
+                channelname: general,
+                description: general chat!
+                hostserver_id: 14,
+            },
+
+            19:{
+                id: 19,
+                channelname: team_signups,
+                hostserver_id: 14,
+            },
+
+            41:{
+                id: 41,
+                channelname: trivianight,
+                hostserver_id: 14,
+            },
+        },
+        messages:{
+           29:{ 
+                 id: 29,
+                 userId: 12,
+                 channelId: 6,
+                 message: 'Unless?',
+                 isPrivate: false,
+               },
+           51:{ 
+                 id: 51,
+                 user_id: 32,
+                 channel_id: 21,
+                 message: 'They cant see this',
+                 isPrivate: true,
+               },
+    
+         },
+       membership:{
+           41:{ 
+                 id: 41,
+                 serverId: 14,
+                 userId: 12,
+               },
+           05:{ 
+                 id: 05,
+                 serverId: 21,
+                 userId: 12,
+               },
+      },
+
+    },
+
+   errors: {
+      login: ["Incorrect username/password combination"]
+   },
+   session: {currentUserId: 32}
+}
+```
