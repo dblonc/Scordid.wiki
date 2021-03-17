@@ -2,10 +2,8 @@
 * * Splash
 * /login
 * * SessionForm
-* signup
+* /signup
 * * SessionForm
-* /dashboard
-* /channellist
 * /serverlist
 * /servers/:id
-* * /servers/serverid/:id
+* /channel/:id
